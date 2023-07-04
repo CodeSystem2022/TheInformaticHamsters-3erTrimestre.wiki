@@ -1,0 +1,1 @@
+**2. [SEMANA 2](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/blob/main/PYTHON/Clase2_ManejoArchivos.py)**
