@@ -1,5 +1,4 @@
 # Welcome to the TheInformaticHamsters-3erTrimestre wiki!
 <div align="center">
-
-![](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/blob/main/wiki_images/seinfeld__1.jpg)
+https://gifdb.com/images/high/go-team-work-seinfeld-dance-elaine-george-jerry-0agdizfuuluyv3b3.gif
 </div>
