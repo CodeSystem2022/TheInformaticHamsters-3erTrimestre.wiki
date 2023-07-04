@@ -22,6 +22,7 @@
 8. **[SEMANA 8](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/blob/main/JAVASCRIPT/Clase8-Static.js)**
 9. **[SEMANA 9](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVASCRIPT/Clase%209)**
 10. **[SEMANA 10](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVASCRIPT/Clase%2010)**
+11. **[SEMANA 11](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVASCRIPT/Clase%2010)**
 
 **JAVA**
 -------------------------------------------------------------------------------------------------------------------------------------------------
