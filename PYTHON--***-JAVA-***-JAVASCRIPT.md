@@ -1,5 +1,6 @@
+<div align="center">
 ![](https://media.giphy.com/media/hZj44bR9FVI3K/giphy.gif)
-
+</div>
 
 
 1. **[SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/blob/main/PYTHON/Clase1_Excepciones.py)**
