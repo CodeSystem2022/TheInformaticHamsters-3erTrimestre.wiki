@@ -1,1 +1,1 @@
-Welcome to the TheInformaticHamsters-3erTrimestre wiki!
+# Welcome to the TheInformaticHamsters-3erTrimestre wiki!
