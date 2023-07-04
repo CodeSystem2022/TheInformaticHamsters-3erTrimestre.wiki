@@ -23,4 +23,17 @@
 9. **[SEMANA 9](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVASCRIPT/Clase%209)**
 10. **[SEMANA 10](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVASCRIPT/Clase%2010)**
 
+**JAVA**
+-------------------------------------------------------------------------------------------------------------------------------------------------
+1. **[SEMANA 1](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/blob/main/JAVA/Clase1-LaboratorioEnJava.java)**
+2. **[SEMANA 2](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase2%20-%20Bloques%20y%20mucho%20mas)**
+3. **[SEMANA 3](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase3%20-%20ForEach%20-%20Autoboxing%20-%20Unboxing%20-%20Modificadores%20de%20acceso)**
+4. **[SEMANA 4](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase4%20-%20Sobreescritura%20-%20InstanceOf)**
+5. **[SEMANA 5](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase5%20-%20Conversi%C3%B3n%20de%20objetos)**
+6. **[SEMANA 6](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase6%20-%20Conversi%C3%B3n%20de%20objetos)**
+7. **[SEMANA 7 ](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase7%20-%20Interfaces%20en%20Java)**
+8. **[SEMANA 8](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase8-%20Manejo%20de%20Exepciones/ManejoExepcciones1)**
+9. **[SEMANA 9](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase09/CalculadoraUTN)**
+10. **[SEMANA 10](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase10%20-%20Proyecto%20Listar%20Personas/ListarPersonas)**
+11. **[SEMANA 11](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/JAVA/Clase_12%20JAVA%20Proyecto%20estudiantes%20Parte%202)**
 
