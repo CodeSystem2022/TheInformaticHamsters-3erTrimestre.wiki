@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![gif](https://https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/tree/main/wiki_images)
+
 
 </div>
 
