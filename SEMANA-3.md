@@ -1,0 +1,1 @@
+**3. [SEMANA 3](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/blob/main/PYTHON/Clase3_ProyectoCatalogoDePeliculas.py)**
