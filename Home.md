@@ -1,5 +1,5 @@
 # Welcome to the TheInformaticHamsters-3erTrimestre wiki!
 <div align="center">
 
-![](https://ar.pinterest.com/pin/523543525428708042/)
+![](https://github.com/CodeSystem2022/TheInformaticHamsters-3erTrimestre/blob/main/wiki_images/seinfeld__1.jpg)
 </div>
